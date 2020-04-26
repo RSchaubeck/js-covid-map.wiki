@@ -1,1 +1,1 @@
-![Wireframe](https://wireframe.cc/KxjpiC)
+![Wireframe](https://imgur.com/a/oeW0ztj)
