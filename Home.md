@@ -1,3 +1,13 @@
-## Background and Overview
+## Functionality and MVPs
 
-Currently, the world is at a halt due to the COVID-19 global pandemic. The purpose of this app is to convey the seriousness and urgency required to stop the spread through D3 data visualization. This app's main functionality is to have a dynamic and interactive map that users can traverse to show the rate of infection, and the speed at which it spread. Being able to see a visual representation of the spread of COVID will communicate better the seriousness of this virus.
+1. Connect to Leaflet API and be able to display a map
+
+2. Connect to COVID-19 API and store the data
+
+3. Use D3 to represent the data as an overlay on the map
+
+4. Add input for user to change the date or type of data they want to see
+
+### Bonus Functionality
+
+* Graphical representations of different COVID stats over time
